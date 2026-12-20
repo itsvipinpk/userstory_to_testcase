@@ -1,5 +1,6 @@
 export interface GenerateRequest {
   storyTitle: string
+  summary?: string
   acceptanceCriteria: string
   description?: string
   additionalInfo?: string
@@ -23,6 +24,7 @@ export interface GenerateResponse {
 export interface JiraStory {
   storyId: string
   storyTitle: string
+  summary: string
   description: string
   acceptanceCriteria: string
   additionalInfo: string

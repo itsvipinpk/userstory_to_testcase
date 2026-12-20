@@ -175,6 +175,7 @@ jiraRouter.get('/story/:storyId', async (req: express.Request, res: express.Resp
     res.json({
       storyId: issue.key,
       storyTitle: toPlainText(fields.summary),
+      summary: '',
       description,
       acceptanceCriteria,
       additionalInfo
